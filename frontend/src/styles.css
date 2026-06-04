@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f1f5f9;
+  }
+}
+
+@media print {
+  .no-print { display: none !important; }
+}
+
+.status-available { background: #d1fae5; color: #065f46; }
+.status-rented { background: #fce7f3; color: #9d174d; }
+.status-active { background: #e0e7ff; color: #3730a3; }
+.status-returned { background: #d1fae5; color: #065f46; }
+.status-pending { background: #fef3c7; color: #92400e; }
+.status-confirmed { background: #e0e7ff; color: #3730a3; }
+.status-cancelled { background: #fce7f3; color: #9d174d; }
+.status-completed { background: #d1fae5; color: #065f46; }
+.status-maintenance { background: #ffedd5; color: #7c2d12; }
